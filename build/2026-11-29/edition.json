@@ -2,11 +2,11 @@
  "date": "2026-11-29",
  "display_date": "29 November 2026",
  "title": "Weeks putting off one document. Done in one evening.",
- "dek": "A client who talked a stuck document out of her head in one evening, Claude turning your ideas into desktop apps, and a till that spots your mistakes.",
+ "dek": "A coach who talked a stuck document out of her head in one evening, Claude turning your ideas into desktop apps, and a till that spots your mistakes.",
  "hero_alt": "Cartoon of James Wheable at his desk with his bulldog",
  "greeting": "Happy Sunday.",
  "opener": [
-  "One of my clients had a guide for her customers sitting on her list for weeks. Everything it needed was in her head, and that was the whole problem.",
+  "One of my clients, a coach over in New Zealand, had a guide for her customers sitting on her list for weeks. Everything it needed was in her head, and that was the whole problem.",
   "What finally got it done wasn't writing. It was talking."
  ],
  "index": [
@@ -20,7 +20,7 @@
   },
   {
    "label": "The Win",
-   "line": "a client who talked a stuck document out of her head in one evening"
+   "line": "a coach in New Zealand who talked a stuck document out of her head in one evening"
   },
   {
    "label": "Tool of the Week",
@@ -96,13 +96,13 @@
     "take": "Your head is a filing cabinet with no drawers. Talking empties it in order. Staring at a blank page never does."
    },
    "paragraphs": [
-    "One of my clients runs client services for a coaching and seminar business. The documents, the follow-ups, the how-tos the clients get: all of it lives in her head.",
-    "That was the problem. She told me she couldn't take on more clients, because every new one meant more of her own hours doing the work.",
+    "One of my clients runs a small coaching business in New Zealand. The guides, the follow-ups, the how-tos her clients get: all of it lives in her head.",
+    "That was the problem. Every new client meant more of her own evenings doing the work, so she couldn't take on more.",
     "One client document had been on her list for weeks. She kept starting it and stopping.",
-    "So one evening she tried something different. She didn't ask AI to write it. She talked it through out loud, and the AI turned what she said into the document. In her words: \"Can I get this out of my head? This is how I want to create it.\"",
+    "So one evening she tried something different. She didn't ask AI to write it. She talked it through out loud, the way she'd explain it to a client, and the AI turned what she said into the document.",
     "A few hours later it was finished, and it went out to all her clients.",
     "Her verdict: with AI doing the building, she reckons she could take on a lot more clients and give every one of them a better service.",
-    "She still checks everything before it goes. As she put it, the humans should still be the final sign-off. The AI does the hours. She gives the tick."
+    "She still reads everything before it goes. The AI does the hours. She gives the tick."
    ],
    "illustration_alt": "Cartoon of a woman at her kitchen table at night talking with her hands to a laptop, a cat asleep on a tall stack of notes, and the finished document coming out of the printer behind her"
   },
@@ -183,5 +183,5 @@
   "Pick the document you keep putting off and talk it out.",
   "See you next Sunday."
  ],
- "whatsapp": "Hi everyone, hope you've had a good weekend. Here's this week's This Week in AI.\nOne of my clients had a document stuck in her head for weeks. She talked it out to AI one evening and it was finished that night. Plus Claude can now put a tool you describe straight onto your desktop.\nAnd a snow globe Christmas card for your business.\nFour minutes to read."
+ "whatsapp": "Hi everyone, hope you've had a good weekend. Here's this week's This Week in AI.\nA client of mine in New Zealand had a document stuck in her head for weeks. She talked it out to AI one evening and it was finished that night. Plus Claude can now put a tool you describe straight onto your desktop.\nAnd a snow globe Christmas card for your business.\nFour minutes to read."
 }
