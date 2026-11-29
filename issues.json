@@ -1,6 +1,22 @@
 {
   "issues": [
     {
+      "date": "2026-11-29",
+      "displayDate": "29 November 2026",
+      "title": "Weeks putting off one document. Done in one evening.",
+      "dek": "A coach who talked a stuck document out of her head in one evening, Claude turning your ideas into desktop apps, and a till that spots your mistakes.",
+      "file": "issues/2026-11-29.html",
+      "contents": [
+        "The Newsline, Claude now turns a tool you describe into a desktop app",
+        "Looking Sideways, The self-checkout spots your missed scan. Shoppers fix it themselves.",
+        "The Win, Weeks putting off one document. Done in one evening.",
+        "Tool of the Week, Drop your notes into Gemini Notebook. Get a website back.",
+        "Prompt of the Week, Get the document out of your head, one question at a time",
+        "The Odd One, Tidal is deleting 29 million AI songs almost nobody played",
+        "The Magnum, An Aussie Christmas in a snow globe, with sand for snow"
+      ]
+    },
+    {
       "date": "2026-11-22",
       "displayDate": "22 November 2026",
       "title": "Google's do-it-for-you AI is now free in Australia",
