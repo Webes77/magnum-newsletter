@@ -1,0 +1,36 @@
+# Assumptions and working notes, This Week in AI, 6 December 2026
+
+Draft run Saturday 5 Dec 2026, 6am Gold Coast. Covered window: Sat 28 Nov to Fri 4 Dec 2026 (Gmail after:2026/11/28 before:2026/12/05). 32 threads, all read in full by three reading passes. Skipped as not newsletter material: hey@eliotprince.com. Promos noted and not used: six Innovating with AI "AI Company Brain" course emails, DeepLearning.AI course promo.
+
+All pictures and the video were made on fal (standing change of 22 Nov: no Higgsfield).
+
+## Step 1B: what the big newsletters all do (The Rundown, Superhuman, Evolving AI)
+1. A short greeting, then the lead story's sharpest fact. "Welcome back, Superhuman. Ever wish you could see what someone was thinking? Now you can." / "Good morning, AI enthusiasts... The biggest names in tech are making a rare joint call to upgrade the encryption..."
+2. Headlines are subject, verb, result. "Amazon unexpectedly releases a frontier-level open model"; "Bernie Sanders declares an AI emergency".
+3. The first sentence of a story carries who, what and a date or number.
+4. A short sign-off with names, no pitch. "See you soon, Rowan, Zach..." / "Until next time, Zain, Theodore..."
+Applied: opener opens on the Win's sharpest true detail (excavator operator, sandwich makers); headlines subject-verb-result; leads carry who, what and date. Difference: all three led on industry news (encryption warning, Nvidia hearings, Amazon Ergo). Our rule picks for the reader, so none of those lead. Noted for James, no change made.
+
+## Choices made because nobody could be asked
+- The Win: the Win bank's next unused entry, Fireflies 01M1J5JGSK8RMXT1V0RAR9PX2A (Make Claude Yours coaching session, 3 Sep 2026), 07:56 to 08:33, 18:14 to 19:10 and 1:14:21 to 1:14:45. The client (office and HR for a civil and plumbing contractor) rewrote a copied, plain job ad with AI; it ran on Facebook, LinkedIn and free job sites; her verdict quoted. She gave no applicant or hire numbers, and the page says so rather than inventing any. Slogans her boss didn't like and the movie-quotes instruction that put Shawshank in an ad are both from the transcript. Written without names, state, town or figures ("their plumbing crew had shrunk", not the numbers; "sandwich shop staff" for the brand she named). It is older than 60 days, so the last paragraph gives the up-to-date version (keep business details in a project) as the reader's next step, not something the client did. Not a repeat: no recruitment or civil contractor Win in issues/. Also checked: 01M6MW0ZKYAGNNV2JQXH8WWPS9 ran on 29 Nov. Add both ids to the Win bank's Used list in ROUTINE.md (this run never pushes to main, so it is left for the Sunday run or a session).
+- Newsline: Meta's update of 2 Dec 2026 on its own newsroom page (unlabelled realistic AI content and in some cases profiles ineligible for recommendations on Instagram and Facebook; notification; self-disclose or request review). Cartoons and minor edits exempt, labels don't cut reach, pre-publish warning: TechCrunch 2 Dec. "Meta names no country limits" is literal. Picture is Meta's own header for that page (AI info labels on posts), dated 2024 but shows the subject exactly.
+- Looking Sideways: TrueLayer newsroom, 27 Nov 2026, Papa Johns agentic Pay by Bank in the FCA Supercharged Sandbox, limits set with the bank, approval in the banking app, cancel any time. PayTo facts from CommBank, ANZ, Macquarie and NAB help pages. "Nobody here has pointed one at an AI yet" is kept loose (none found).
+- Tool: Zapier agent-built Zaps, Zapier blog 1 Dec 2026 (Wade Foster). Free and paid accounts, Pro trial to 31 Dec 2026, MCP tool calls free to 5 Jan 2027 then 1 task each. Zapier quotes no dollar price, so none is given. Not in the last eight editions. Picture is Zapier's own screenshot of Claude building a starred-email Zap.
+- Prompt of the Week ties to The Win: an interview-first job ad prompt, one fill-in, one question at a time, [CHECK] for gaps, no invention, ends with three phone-screen questions. Reviewed against notes/prompt-review-standards.md (role, reasons given, numbered steps, guard against invention, defined output and stop).
+- Odd One: Amazon removing most AI chatbot toys, Futurism 2 Dec 2026, citing Fairplay and PIRG testing. Whether the removal covers Amazon Australia is not stated, so the page says only "its site".
+- Magnum: trend is the exploded-view product shot (layers floating apart), plus the Gemini 4 Neon "stills come to life" buzz in Superhuman. Made with openai/gpt-image-2.6/flare/text-to-image, then kling/v4/image-to-video, 5 s, 1080p, H.264 (avc1 checked), frames looked at. The finished pie is overfilled; the take makes the joke.
+- Vendor spread: Meta (Newsline), Zapier (Tool), UK fintech (Looking Sideways), Amazon (Odd One), OpenAI and Kling only as the Magnum's tools.
+
+## First screen: versions written and judged
+Title: (1) "Instagram will hide your AI photos from new customers" (2) "Her job ads were dull. AI fixed one." (3) "Her job ad pulled sandwich makers. AI rewrote it." Kept 3: a person like the reader and a hook, and not a repeat of the Win headline.
+Opener: (1) the Instagram rule (2) the full Win retold (3) the sandwich-makers detail, then the rewrite and the Shawshank slip. Kept 3.
+WhatsApp: (1) Instagram first (2) Win only (3) Win, then Instagram. Kept 3. The fixed greeting keeps "this week's", as the routine sets it.
+
+## Outside edit
+Two rounds. Round 1: Win had no stated result and loose ends (slogan, "tools have moved on"); the story told three times across title, opener and Win headline; Odd One had no Australian takeaway; Looking Sideways headline ended on its dull half and used "just"; Tool pricing read like a pricing page; drill example weak. All fixed. Round 2: Win headline "beat them all" claimed performance the transcript doesn't support, and the WhatsApp line stated her opinion as fact. Both fixed.
+
+## Stories read and not run
+Post-quantum encryption warning from the NSA and eight big tech firms (real, but the owner's action is "keep devices updated", which the newsletters already say; held for a heads-up if a local agency issues advice). DoorDash breach including Australia (customer data, no passwords or cards; considered as a heads-up, dropped for space and because DoorDash notifies customers directly). ChatGPT dots worldwide on Plus (ran as the always-on assistant on 4 Oct). Gemini 4 Live Translate (Australian availability unconfirmed). Claude on Apple Watch. Amazon Ergo and Quick Docs (preview, US-centred). GPT-6.2, Riemann proof, Sanders, Amodei and Altman essays, Nvidia hearings, OpenAI and Apple lawsuits (no Monday action). Claude "sabotage" claims. Meta Muse Charm. CapCut in ChatGPT. Lumin (sponsored). Hiring kit tutorial (The Rundown), which overlaps the Prompt and was not copied.
+
+## Build command (for the Sunday run)
+python3 tools/build_edition.py --edition build/2026-12-06/edition.json --magnum-video build/2026-12-06/the-magnum.mp4 --magnum-poster build/2026-12-06/the-magnum-still.png --illustration "The Newsline=build/2026-12-06/the-newsline.jpg" --illustration "Looking Sideways=build/2026-12-06/looking-sideways.jpg" --illustration "The Win=build/2026-12-06/the-win.jpg" --illustration "Tool of the Week=build/2026-12-06/tool-of-the-week.png" --repo /home/user/magnum-newsletter

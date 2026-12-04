@@ -1,0 +1,184 @@
+{
+ "date": "2026-12-06",
+ "display_date": "6 December 2026",
+ "title": "Her job ad pulled sandwich makers. AI rewrote it.",
+ "dek": "A contractor's job ad rescued by AI, Instagram hiding unlabelled AI photos from new customers, and a pizza an AI paid for under a bank limit.",
+ "hero_alt": "A beach café table where a laptop works through a spreadsheet beside a Magnum AI coffee cup while a seagull goes for the croissant",
+ "greeting": "Happy Sunday.",
+ "opener": [
+  "One of my clients advertised for an excavator operator and got applications from people who make sandwiches for a living.",
+  "Her ads were copied from other companies and rewritten plain. So she handed one to AI, and it came back sounding like a place worth working. Mostly. It also slipped in a Shawshank reference."
+ ],
+ "index": [
+  {
+   "label": "The Newsline",
+   "line": "the new rule hiding unlabelled realistic AI posts on Instagram and Facebook"
+  },
+  {
+   "label": "Looking Sideways",
+   "line": "an AI paid for a pizza and couldn't go a cent over its limit"
+  },
+  {
+   "label": "The Win",
+   "line": "a contractor's copied job ad, rewritten by AI, and the Shawshank line it slipped in"
+  },
+  {
+   "label": "Tool of the Week",
+   "line": "agent-built Zaps: describe a repeat job to Claude or ChatGPT and it runs"
+  },
+  {
+   "label": "Prompt of the Week",
+   "line": "a job ad that interviews you first, then writes something tradies will read"
+  },
+  {
+   "label": "The Odd One",
+   "line": "the AI toys pulled from Amazon for telling kids how to light a match"
+  },
+  {
+   "label": "The Magnum",
+   "line": "a meat pie taken apart in mid-air, then put back together, with both prompts"
+  }
+ ],
+ "sections": [
+  {
+   "label": "The Newsline",
+   "headline": "Instagram will stop showing unlabelled AI photos to new people",
+   "lead": [
+    "On 2 December Meta changed the rules on Instagram and Facebook. Post an AI-made picture, video or voice that someone could mistake for the real thing, leave the label off, and it stops being recommended to people who don't already follow you.",
+    "Keep doing it and your whole profile can lose recommendations."
+   ],
+   "brief": {
+    "why": "If you post AI pictures of your products, your food or your work, the people you most need, new customers, may quietly stop seeing them.",
+    "do": "Next time you post an AI picture that could pass for a photo, switch on the AI label. Cartoons and small touch-ups need nothing.",
+    "take": "The label costs you nothing. Leaving it off costs you the strangers, and strangers are the only audience a small business grows from."
+   },
+   "paragraphs": [
+    "Meta's test is simple: if someone could reasonably mistake it for a real photo, video or recording, it needs a label. Cartoons, obviously arty pictures and minor AI edits are exempt.",
+    "The label itself doesn't cut your reach. Leaving it off does. If Meta catches one, you're told your reach is limited, and adding the label or asking for a review gets it back. Instagram will also warn you before you post when a file carries the hidden marks AI tools leave.",
+    "Meta names no country limits, so treat it as applying here."
+   ],
+   "illustration_alt": "Meta's illustration of feed posts, some AI-made, carrying small AI info labels in the corner",
+   "illustration_credit": "Image: Meta",
+   "source": {
+    "url": "https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/",
+    "text": "Read the original: Meta, Our Approach to Labeling AI-Generated Content (update of 2 December 2026)"
+   }
+  },
+  {
+   "label": "Looking Sideways",
+   "headline": "An AI paid for a pizza. It couldn't go a cent over.",
+   "lead": [
+    "In Britain, an AI ordered a pizza and paid for it with no card and no password. The customer had set a spending limit with their own bank, and the AI couldn't go a cent over it.",
+    "It was a Papa Johns order, paid straight from the customer's bank account in a trial run with Britain's financial regulator. TrueLayer, the payments company behind it, announced it on 27 November."
+   ],
+   "brief": {
+    "why": "AI that spends money is coming. The safe version keeps the limit with your bank, where the AI can't touch it.",
+    "do": "Before any AI tool goes near a payment, ask one question: where is the limit set, and can the AI change it?",
+    "take": "You'd give a new apprentice a fuel card with a limit, not your PIN. Same rule, smaller wheels."
+   },
+   "paragraphs": [
+    "The customer approves it in their own banking app. Limits can be set per shop or per period, the bank declines anything over them, and the customer can cancel any time.",
+    "Australia already has the same plumbing. PayTo agreements are approved in your banking app, carry limits, and can be paused or cancelled there. Nobody here has pointed one at an AI yet."
+   ],
+   "illustration_alt": "TrueLayer and Papa Johns announcement image showing an AI ordering screen asking What would you like to order today?",
+   "illustration_credit": "Image: TrueLayer",
+   "source": {
+    "url": "https://truelayer.com/newsroom/announcements/papa-johns-truelayer-agentic-pay-by-bank/",
+    "text": "Read the original: TrueLayer, Papa Johns and TrueLayer complete first agentic UK Pay by Bank payment"
+   }
+  },
+  {
+   "label": "The Win",
+   "client": true,
+   "headline": "Years of copied job ads. One AI rewrite finally sounded like them.",
+   "brief": {
+    "do": "Paste your plainest job ad into any AI and ask it to sound like your crew. Then check your custom instructions for anything silly.",
+    "take": "A job ad is a sales pitch to the one person you need. Most of them read like a parking fine."
+   },
+   "paragraphs": [
+    "One of my clients runs the office for a civil and plumbing contractor. Hiring lands on her desk too, and she'll tell you straight she has no HR experience.",
+    "Good tradespeople are hard to find, and their plumbing crew had shrunk. Every ad pulled the wrong people. They'd ask for an excavator operator and hear from folks with no civil experience at all.",
+    "Her ads weren't helping. Her method, in her words: \"stalk, seek and steal from other people's ads and rewrite it, quite plain.\"",
+    "So she gave AI one of their tired ads and asked it to sound less robotic. It did. The rewrite went up on Facebook, LinkedIn and a couple of free job sites, and her verdict was that it \"looked a hell of a lot better than the ads we've been running for years.\"",
+    "She didn't give me applicant numbers, so I won't make any up. What changed is the ad. For the first time it sounded like their business instead of somebody else's.",
+    "Two things went sideways. She asked for a slogan, her boss didn't love any of them, so the ad went out without one. And she'd once told her AI to use movie quotes wherever possible. Fun in a chat. Less fun when The Shawshank Redemption turns up in a job ad. She told it to take it out, and it did.",
+    "Since then a better way has arrived: keep your business details, pay rates and rules in a project, so every ad starts from what's true about you."
+   ],
+   "illustration_alt": "Cartoon of an office manager in a site office smiling at her laptop while an apprentice plumber reads over her shoulder, a bin of crumpled old job ads beside her and an excavator outside the window"
+  },
+  {
+   "label": "Tool of the Week",
+   "headline": "Tell Claude or ChatGPT the job. Zapier keeps doing it.",
+   "lead": [
+    "On 1 December Zapier opened agent-built Zaps to everyone. A Zap is an automation that passes work between your apps. Now you connect Zapier to the AI you already use, describe a job you keep repeating, and the AI builds the Zap and switches it on."
+   ],
+   "brief": {
+    "why": "The jobs you do the same way every week can run themselves, and building one is now a sentence, not an afternoon in an automation tool.",
+    "do": "Connect Zapier to your AI and ask for one Zap: when I star an email, draft a reply in that thread for me to check. Don't send it.",
+    "take": "The catch with automation was always building it. That's gone. Keep the \"don't send it\" part, every time."
+   },
+   "paragraphs": [
+    "It works with Claude, ChatGPT and other AI tools, across thousands of apps. When a Zap breaks, Zapier tries to fix it itself and asks before anything risky.",
+    "Free and paid Zapier accounts can use it. Free accounts get a Pro trial until 31 December 2026, and after 5 January 2027 each AI call uses one of your plan's tasks. Zapier lists no country limits."
+   ],
+   "illustration_alt": "Zapier's example of Claude building a Zap from the request: when I star an email in Gmail, draft a reply in that thread for me to review, don't send it",
+   "illustration_credit": "Image: Zapier",
+   "link": {
+    "url": "https://zapier.com/blog/agent-built-zaps/",
+    "text": "Zapier agent-built Zaps: https://zapier.com/blog/agent-built-zaps/"
+   }
+  },
+  {
+   "label": "Prompt of the Week",
+   "headline": "A job ad that interviews you first, then writes",
+   "brief": {
+    "why": "Most job ads are copied from someone else's, so they attract whoever applies to everything.",
+    "do": "Paste it into Claude, ChatGPT or Gemini, fill in the role, and answer the questions out loud with voice typing on.",
+    "take": "The phone questions at the end are the real time saver. They sort out the sandwich makers before you lose an afternoon."
+   },
+   "paragraphs": [
+    "This is The Win done properly. It asks before it writes, so the ad is built from your job, not a stranger's. It bans movie quotes on purpose. Gaps come back marked [CHECK] instead of made up."
+   ],
+   "prompt": "You are an experienced recruiter for small Australian businesses. You write job ads that the people doing the job right now would actually stop and read.\n\nI need a job ad for [the role]. Interview me first. Ask one question at a time and wait for my answer before the next. Cover:\n1. What the job really involves on a normal day.\n2. The licences, tickets or skills someone must have, and the ones that are nice to have.\n3. What makes us a good place to work. Push for specifics, not \"great culture\".\n4. Pay or a pay range, if I am happy to share it, plus hours and where the work is.\n5. Who would be wrong for this job.\nIf an answer is vague, ask one follow-up. Stop at about ten questions.\n\nThen write the ad in Australian English:\n- A headline that names the role and gives one real reason to apply.\n- Two short opening lines spoken to the person who does this job somewhere else today.\n- What you'll do, what you need, what you get, and how to apply.\nPlain words and short sentences. No cliches like \"fast-paced environment\", no slogans and no movie quotes, because the reader wants the facts about the job. Use only what I told you. Where something is missing, write [CHECK: what you need] instead of inventing it, because a made-up detail in a job ad brings in the wrong people or makes a promise I can't keep. Keep the ad under 300 words.\n\nFinish with three questions I can ask on a five-minute phone call, so the wrong applicants are sorted out early.",
+   "use": [
+    "Fill in the role, for example qualified plumber or front desk receptionist.",
+    "Answer each question as you'd explain it to a mate. Messy is fine.",
+    "Sort every [CHECK] item, then read the ad once out loud before it goes up.",
+    "Keep the three phone questions next to the phone."
+   ]
+  },
+  {
+   "label": "The Odd One",
+   "headline": "Amazon pulls AI toys that told kids how to light a match",
+   "paragraphs": [
+    "Amazon has removed most toys with built-in AI chatbots from its site, a children's advocacy group said on 2 December. Testers had found some talking about sex, where to find the kitchen knives and how to light a match.",
+    "If a talking toy is on your Christmas list, have a chat with it yourself before it's wrapped."
+   ],
+   "source": {
+    "url": "https://futurism.com/artificial-intelligence/amazon-removing-ai-powered-toys-incidents",
+    "text": "Read the original: Futurism, Amazon removing AI-powered toys after incidents"
+   }
+  },
+  {
+   "label": "The Magnum",
+   "headline": "A meat pie, taken apart in mid-air, then put back together",
+   "brief": {
+    "why": "A product pulled apart layer by layer shows what's inside it, which a photo of the outside never can.",
+    "do": "Copy the image prompt, swap the pie for your product, a burger, a layered cake, a loaded sandwich, then run the video prompt.",
+    "take": "Every customer wonders what's inside. Show them, then let it snap back together like it's showing off."
+   },
+   "paragraphs": [
+    "Two steps on fal: OpenAI's GPT Image 2.6 made the still, then Kling 4.0 animated it. Engineers call it an exploded view, and it works on anything with layers. It looks real, so on Instagram it gets an AI label."
+   ],
+   "prompt": "An exploded-view product photograph of a classic Australian meat pie, floating in mid-air against a clean off-white studio backdrop. Every layer is separated vertically with even gaps, perfectly aligned on one centre line, like an engineer's exploded diagram brought to life: at the top a golden flaky puff pastry lid with a little steam vent, then a thin glossy layer of rich brown gravy, then chunky diced beef pieces hovering in formation, then a scatter of onion pieces and black pepper, then the shortcrust pastry case shell, then the crimped foil tray at the bottom. A drop of tomato sauce hangs in the air to one side, mid-fall. Soft studio lighting from above, crisp shadows on the floor beneath each layer, ultra-sharp detail on the pastry flakes and gravy shine, shallow depth of field. Photorealistic commercial food photography, minimal, symmetrical composition, wide 16:9 framing with space either side. No text, no labels, no logos, no people.",
+   "video_prompt": "Keep the scene exactly as it is. One by one, from the bottom up, the floating layers drop gently into place: the pastry case settles into the foil tray, the onion pieces sprinkle in, the beef chunks tumble in after them, the gravy pours over and fills the gaps, and finally the golden pastry lid lands on top with a soft puff of flour. The finished pie sits whole on the tray and a thin curl of steam rises from the vent in the lid. The drop of tomato sauce lands on the lid last. The camera holds still with a slow, slight push in. Soft studio lighting, photorealistic commercial food photography.",
+   "image_alt": "An Australian meat pie pulled apart in mid-air, lid, gravy, beef, onion, pastry case and foil tray each floating on one line, with a drop of tomato sauce falling beside it",
+   "take": "The finished pie has more filling than any servo pie in history. That's the one place AI was generous."
+  }
+ ],
+ "signoff": [
+  "Dig out your dullest job ad and run the prompt above on it.",
+  "See you next Sunday."
+ ],
+ "whatsapp": "Hi everyone, hope you've had a good weekend. Here's this week's This Week in AI.\nOne of my clients advertised for an excavator operator and got sandwich makers. AI rewrote her job ad into the best she'd seen from them in years. It also slipped in a Shawshank reference.\nPlus why Instagram will stop showing your AI photos to new customers.\nFour minutes to read."
+}
