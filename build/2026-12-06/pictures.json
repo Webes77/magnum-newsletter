@@ -12,7 +12,7 @@
   "credit": "Image: TrueLayer"
  },
  "The Win": {
-  "url": "https://v3b.fal.media/files/b/0ab51cb6/vJoBkVsLkYwWTLrKnem08_g5ZX9A4N.png",
+  "url": "https://v3b.fal.media/files/b/0ab53f8a/1m20-yRkyCYvrgSVOI9jM_hqoOgp8e.png",
   "file": "the-win.jpg",
   "alt": "Cartoon of an office manager in a site office smiling at her laptop while an apprentice reads over her shoulder, an excavator outside",
   "credit": "Illustration: Magnum AI"
@@ -24,11 +24,10 @@
   "credit": "Image: Zapier"
  },
  "The Magnum": {
-  "still": "https://v3b.fal.media/files/b/0ab51ca7/lA9gJUJR_BuhGFjHzj1K6_clu9f5Gk.png",
-  "video": "https://v3b.fal.media/files/b/0ab51cc5/H3UDiQBkftd84eZKHGrF5_output.mp4",
-  "still_file": "the-magnum-still.png",
+  "video": "https://brisbane-city-hall-fire-study.netlify.app/",
   "video_file": "the-magnum.mp4",
-  "alt": "An Australian meat pie pulled apart in mid-air, then assembled",
-  "credit": "Made by Magnum AI on fal: GPT Image 2.6, then Kling 4.0"
+  "still_file": "the-magnum-poster.jpg",
+  "alt": "Screen recording of the Brisbane City Hall fire and egress study: 3D model, view from above and inside, people leaving by each exit",
+  "credit": "Screen recording of James's prototype"
  }
 }

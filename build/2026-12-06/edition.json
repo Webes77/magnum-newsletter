@@ -36,7 +36,7 @@
   },
   {
    "label": "The Magnum",
-   "line": "a meat pie taken apart in mid-air, then put back together, with both prompts"
+   "line": "a working fire study of Brisbane City Hall, built from one prompt"
   }
  ],
  "sections": [
@@ -159,24 +159,35 @@
   },
   {
    "label": "The Magnum",
-   "headline": "A meat pie, taken apart in mid-air, then put back together",
+   "headline": "One prompt built a working fire study of Brisbane City Hall",
    "brief": {
-    "why": "A product pulled apart layer by layer shows what's inside it, which a photo of the outside never can.",
-    "do": "Copy the image prompt, swap the pie for your product, a burger, a layered cake, a loaded sandwich, then run the video prompt.",
-    "take": "Every customer wonders what's inside. Show them, then let it snap back together like it's showing off."
+    "why": "AI no longer stops at pictures. One well-written prompt can now build a working tool you can click, test and share.",
+    "do": "Open the live model, press Restart, then click a door to close it and watch where the crowd goes instead.",
+    "take": "The software is no longer the hard part. Knowing what to ask for is."
    },
    "paragraphs": [
-    "Two steps on fal: OpenAI's GPT Image 2.6 made the still, then Kling 4.0 animated it. Engineers call it an exploded view, and it works on anything with layers. It looks real, so on Instagram it gets an AI label."
+    "Toby Walsh, the UNSW AI professor, gave me the prompt at the Brisbane AI Summit. I ran it and refined it a few times. Out came a 3D model of the main auditorium, every person walking out while the smoke comes down. It's a model for discussion, not a real fire plan, and it says so."
    ],
-   "prompt": "An exploded-view product photograph of a classic Australian meat pie, floating in mid-air against a clean off-white studio backdrop. Every layer is separated vertically with even gaps, perfectly aligned on one centre line, like an engineer's exploded diagram brought to life: at the top a golden flaky puff pastry lid with a little steam vent, then a thin glossy layer of rich brown gravy, then chunky diced beef pieces hovering in formation, then a scatter of onion pieces and black pepper, then the shortcrust pastry case shell, then the crimped foil tray at the bottom. A drop of tomato sauce hangs in the air to one side, mid-fall. Soft studio lighting from above, crisp shadows on the floor beneath each layer, ultra-sharp detail on the pastry flakes and gravy shine, shallow depth of field. Photorealistic commercial food photography, minimal, symmetrical composition, wide 16:9 framing with space either side. No text, no labels, no logos, no people.",
-   "video_prompt": "Keep the scene exactly as it is. One by one, from the bottom up, the floating layers drop gently into place: the pastry case settles into the foil tray, the onion pieces sprinkle in, the beef chunks tumble in after them, the gravy pours over and fills the gaps, and finally the golden pastry lid lands on top with a soft puff of flour. The finished pie sits whole on the tray and a thin curl of steam rises from the vent in the lid. The drop of tomato sauce lands on the lid last. The camera holds still with a slow, slight push in. Soft studio lighting, photorealistic commercial food photography.",
-   "image_alt": "An Australian meat pie pulled apart in mid-air, lid, gravy, beef, onion, pastry case and foil tray each floating on one line, with a drop of tomato sauce falling beside it",
-   "take": "The finished pie has more filling than any servo pie in history. That's the one place AI was generous."
+   "steps": [
+    "Open the live model below and press Restart.",
+    "Set the speed to 8x and watch the crowd split between the doors.",
+    "Try Above and Inside to look at it from every angle.",
+    "Close a door, or switch from a seated theatre to a standing cocktail crowd, and run it again."
+   ],
+   "after": [
+    "Every figure in it lists where it came from and how far to trust it. Copy that for anything you build."
+   ],
+   "link": {
+    "url": "https://brisbane-city-hall-fire-study.netlify.app/",
+    "text": "Try the live model: brisbane-city-hall-fire-study.netlify.app"
+   },
+   "image_alt": "A 3D model of Brisbane City Hall's main auditorium seen from above and from inside, with coloured dots for people leaving by each exit and a plan of the exits beside it",
+   "take": "Swap the building for your shop, your site or your venue. One prompt, a few rounds of fixing, and you have something a client can click."
   }
  ],
  "signoff": [
   "Pick the job you're stuck on at the last step and hand AI everything you've already done.",
   "See you next Sunday."
  ],
- "whatsapp": "Hi everyone, hope you've had a good weekend. Here's this week's This Week in AI.\nOne of my clients wrote the scripts and filmed his product, then got stuck at the edit. Claude Code turned his clips into two finished videos in 25 minutes.\nPlus why Instagram will stop showing unlabelled AI photos to new customers.\nFour minutes to read."
+ "whatsapp": "Hi everyone, hope you've had a good weekend. Here's this week's This Week in AI.\nOne of my clients wrote the scripts and filmed his product, then got stuck at the edit. Claude Code turned his clips into two finished videos in 25 minutes.\nPlus a working fire study of Brisbane City Hall, built from one prompt.\nFour minutes to read."
 }
