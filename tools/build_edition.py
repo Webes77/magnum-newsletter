@@ -353,6 +353,10 @@ def render_section(s: dict, magnum_url: str, new: bool = False, num: int = 0) ->
             out += prompt_block("The video prompt", video_prompt, new)
         if not new:
             out += media
+        # Optional since 6 Dec 2026: a link to something live the Magnum built (first used for a working prototype).
+        if s.get("link"):
+            link = s["link"]
+            out.append(f'        <a class="tool-link" href="{attr(link["url"])}" target="_blank" rel="noopener">{esc(link["text"])}</a>')
         if s.get("take"):
             out.append(f'        <p class="magnum-take">Take from it:<br />{esc(s["take"])}</p>')
     if src.get("url"):
