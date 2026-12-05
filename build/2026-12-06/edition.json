@@ -1,13 +1,13 @@
 {
  "date": "2026-12-06",
  "display_date": "6 December 2026",
- "title": "Her job ad pulled sandwich makers. AI rewrote it.",
- "dek": "A contractor's job ad rescued by AI, Instagram hiding unlabelled AI photos from new customers, and a pizza an AI paid for under a bank limit.",
+ "title": "He filmed it. AI edited it in 25 minutes.",
+ "dek": "A client stuck at the edit with AI finishing his videos, Instagram hiding unlabelled AI photos from new customers, and a pizza an AI paid for under a bank limit.",
  "hero_alt": "A beach café table where a laptop works through a spreadsheet beside a Magnum AI coffee cup while a seagull goes for the croissant",
  "greeting": "Happy Sunday.",
  "opener": [
-  "One of my clients advertised for an excavator operator and got applications from people who make sandwiches for a living.",
-  "Her ads were copied from other companies and rewritten plain. So she handed one to AI, and it came back sounding like a place worth working. Mostly. It also slipped in a Shawshank reference."
+  "One of my clients did nearly everything right. He asked AI how to sell his product, had it write the scripts, and got the product filmed on a real job.",
+  "Then he got stuck at the edit, where most people stall. Twenty-five minutes with Claude Code later, he had two finished videos."
  ],
  "index": [
   {
@@ -20,7 +20,7 @@
   },
   {
    "label": "The Win",
-   "line": "a contractor's copied job ad, rewritten by AI, and the Shawshank line it slipped in"
+   "line": "a client stuck at the edit, and two finished product videos 25 minutes later"
   },
   {
    "label": "Tool of the Week",
@@ -28,7 +28,7 @@
   },
   {
    "label": "Prompt of the Week",
-   "line": "a job ad that interviews you first, then writes something tradies will read"
+   "line": "plan your product videos, with a script, shot list and edit brief"
   },
   {
    "label": "The Odd One",
@@ -90,21 +90,18 @@
   {
    "label": "The Win",
    "client": true,
-   "headline": "Years of copied job ads. One AI rewrite finally sounded like them.",
+   "headline": "He scripted and filmed his product videos. AI did the edit.",
    "brief": {
-    "do": "Paste your plainest job ad into any AI and ask it to sound like your crew. Then check your custom instructions for anything silly.",
-    "take": "A job ad is a sales pitch to the one person you need. Most of them read like a parking fine."
+    "do": "Pick the job you've stalled on at the last step, and give AI everything you've already done before you ask it to finish.",
+    "take": "The edit was quick because the hard part was already done. His plan, his script, his footage. AI just stitched it together."
    },
    "paragraphs": [
-    "One of my clients runs the office for a civil and plumbing contractor. Hiring lands on her desk too, and she'll tell you straight she has no HR experience.",
-    "Good tradespeople are hard to find, and their plumbing crew had shrunk. Every ad pulled the wrong people. They'd ask for an excavator operator and hear from folks with no civil experience at all.",
-    "Her ads weren't helping. Her method, in her words: \"stalk, seek and steal from other people's ads and rewrite it, quite plain.\"",
-    "So she gave AI one of their tired ads and asked it to sound less robotic. It did. The rewrite went up on Facebook, LinkedIn and a couple of free job sites, and her verdict was that it \"looked a hell of a lot better than the ads we've been running for years.\"",
-    "She didn't give me applicant numbers, so I won't make any up. What changed is the ad. For the first time it sounded like their business instead of somebody else's.",
-    "Two things went sideways. She asked for a slogan, her boss didn't love any of them, so the ad went out without one. And she'd once told her AI to use movie quotes wherever possible. Fun in a chat. Less fun when The Shawshank Redemption turns up in a job ad. She told it to take it out, and it did.",
-    "Since then a better way has arrived: keep your business details, pay rates and rules in a project, so every ad starts from what's true about you."
+    "One of my clients sells a product to tradespeople. He asked AI how to reach them, and it said short how-to videos, the kind tradies pass to each other. So he had Claude write the scripts and got the product filmed going on, on a real job.",
+    "Then he hit the edit, where most people stall. His email to me said it plainly: \"I have been getting Claude to assist in developing these, but have now got stuck.\"",
+    "Because he'd done the thinking, the last step was quick. On a morning walk, I handed Claude Code his scripts, his instructions and his clips with one clear brief.",
+    "Twenty-five minutes later he had two finished videos: an intro, a voiceover reading his script, the repeated bits cut out, music, an end card with his number and a cover photo. The opening shot was AI-made, so he's swapping in a photo of one of his own jobs."
    ],
-   "illustration_alt": "Cartoon of an office manager in a site office smiling at her laptop while an apprentice plumber reads over her shoulder, a bin of crumpled old job ads beside her and an excavator outside the window"
+   "illustration_alt": "Cartoon of a tradesman in his workshop office leaning back to watch a finished video on his laptop, a phone on a little tripod and a marked-up script on the desk beside a cold cup of tea"
   },
   {
    "label": "Tool of the Week",
@@ -130,21 +127,21 @@
   },
   {
    "label": "Prompt of the Week",
-   "headline": "A job ad that interviews you first, then writes",
+   "headline": "Plan your product videos so the edit never stalls",
    "brief": {
-    "why": "Most job ads are copied from someone else's, so they attract whoever applies to everything.",
-    "do": "Paste it into Claude, ChatGPT or Gemini, fill in the role, and answer the questions out loud with voice typing on.",
-    "take": "The phone questions at the end are the real time saver. They sort out the sandwich makers before you lose an afternoon."
+    "why": "Most owners know their product cold and still never make the video, because the job looks bigger than it is.",
+    "do": "Paste it into Claude, ChatGPT or Gemini, fill in the two blanks, and answer the questions out loud with voice typing on.",
+    "take": "The edit brief at the end is the bit that matters. Hand it over with your clips and the last step stops being the one you get stuck on."
    },
    "paragraphs": [
-    "This is The Win done properly. It asks before it writes, so the ad is built from your job, not a stranger's. It bans movie quotes on purpose. Gaps come back marked [CHECK] instead of made up."
+    "This is The Win, planned from the start. The shot list means whoever films it gets everything the edit needs first time. Gaps come back marked [CHECK] instead of made up."
    ],
-   "prompt": "You are an experienced recruiter for small Australian businesses. You write job ads that the people doing the job right now would actually stop and read.\n\nI need a job ad for [the role]. Interview me first. Ask one question at a time and wait for my answer before the next. Cover:\n1. What the job really involves on a normal day.\n2. The licences, tickets or skills someone must have, and the ones that are nice to have.\n3. What makes us a good place to work. Push for specifics, not \"great culture\".\n4. Pay or a pay range, if I am happy to share it, plus hours and where the work is.\n5. Who would be wrong for this job.\nIf an answer is vague, ask one follow-up. Stop at about ten questions.\n\nThen write the ad in Australian English:\n- A headline that names the role and gives one real reason to apply.\n- Two short opening lines spoken to the person who does this job somewhere else today.\n- What you'll do, what you need, what you get, and how to apply.\nPlain words and short sentences. No cliches like \"fast-paced environment\", no slogans and no movie quotes, because the reader wants the facts about the job. Use only what I told you. Where something is missing, write [CHECK: what you need] instead of inventing it, because a made-up detail in a job ad brings in the wrong people or makes a promise I can't keep. Keep the ad under 300 words.\n\nFinish with three questions I can ask on a five-minute phone call, so the wrong applicants are sorted out early.",
+   "prompt": "You are a video producer who makes short how-to videos for small businesses, the kind customers and tradespeople share with each other.\n\nI want to make how-to videos for [your product or service], for [who buys it]. Interview me first. Ask one question at a time and wait for my answer before the next. Cover:\n1. What it does and the one problem it solves for the buyer.\n2. How it is used, step by step, and the mistakes people make with it.\n3. Who will film it, on what (a phone is fine), and where.\n4. Where the videos will go: website, YouTube, Facebook, or sent straight to customers.\nIf an answer is vague, ask one follow-up. Stop at about eight questions.\n\nThen plan two or three videos at most, so I actually finish them. For each one give me:\n- A script, under two minutes read aloud, in plain words written to be spoken.\n- A shot list for whoever films it: each shot, what is in frame, and roughly how long.\n- An edit brief I can hand to an AI tool or an editor later: the intro, where the voiceover goes, what to cut, music, and an end card with my contact details.\nUse only what I told you. Where something is missing, write [CHECK: what you need] instead of inventing it, because a wrong claim about a product is hard to take back once it is on video.",
    "use": [
-    "Fill in the role, for example qualified plumber or front desk receptionist.",
-    "Answer each question as you'd explain it to a mate. Messy is fine.",
-    "Sort every [CHECK] item, then read the ad once out loud before it goes up.",
-    "Keep the three phone questions next to the phone."
+    "Fill in your product or service and who buys it.",
+    "Answer each question the way you'd explain it to a new customer.",
+    "Film from the shot list. A phone is fine.",
+    "Hand the clips and the edit brief to an editor, or to an AI tool that can edit video, such as Claude Code. Check the result before it goes out."
    ]
   },
   {
@@ -177,8 +174,8 @@
   }
  ],
  "signoff": [
-  "Dig out your dullest job ad and run the prompt above on it.",
+  "Pick the job you're stuck on at the last step and hand AI everything you've already done.",
   "See you next Sunday."
  ],
- "whatsapp": "Hi everyone, hope you've had a good weekend. Here's this week's This Week in AI.\nOne of my clients advertised for an excavator operator and got sandwich makers. AI rewrote her job ad into the best she'd seen from them in years. It also slipped in a Shawshank reference.\nPlus why Instagram will stop showing your AI photos to new customers.\nFour minutes to read."
+ "whatsapp": "Hi everyone, hope you've had a good weekend. Here's this week's This Week in AI.\nOne of my clients wrote the scripts and filmed his product, then got stuck at the edit. Claude Code turned his clips into two finished videos in 25 minutes.\nPlus why Instagram will stop showing unlabelled AI photos to new customers.\nFour minutes to read."
 }
