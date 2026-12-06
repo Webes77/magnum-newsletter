@@ -1,6 +1,22 @@
 {
   "issues": [
     {
+      "date": "2026-12-06",
+      "displayDate": "6 December 2026",
+      "title": "He filmed it. AI edited it in 25 minutes.",
+      "dek": "A client stuck at the edit with AI finishing his videos, Instagram hiding unlabelled AI photos from new customers, and a pizza an AI paid for under a bank limit.",
+      "file": "issues/2026-12-06.html",
+      "contents": [
+        "The Newsline, the new rule hiding unlabelled realistic AI posts on Instagram and Facebook",
+        "Looking Sideways, an AI paid for a pizza and couldn't go a cent over its limit",
+        "The Win, a client stuck at the edit, and two finished product videos 25 minutes later",
+        "Tool of the Week, agent-built Zaps: describe a repeat job to Claude or ChatGPT and it runs",
+        "Prompt of the Week, plan your product videos, with a script, shot list and edit brief",
+        "The Odd One, the AI toys pulled from Amazon for telling kids how to light a match",
+        "The Magnum, a working fire study of Brisbane City Hall, built from one prompt"
+      ]
+    },
+    {
       "date": "2026-11-29",
       "displayDate": "29 November 2026",
       "title": "Weeks putting off one document. Done in one evening.",
