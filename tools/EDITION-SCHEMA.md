@@ -18,7 +18,7 @@ turns it into the dated page. `tools/example-edition.json` is the 23 August
 | `index` | list of `{label, line}` | One entry per section present, in section order. `line` is under 16 words, lower-case start. |
 | `sections` | list of section objects | In the fixed order below. |
 | `signoff` | list of strings | Two to four short paragraphs. The last one is a plain farewell. |
-| `whatsapp` | string | The message James pastes into the WhatsApp broadcast above the link. Under 75 words, his voice, no link in it. Opens as James sending it ("Hi everyone, hope you've had a good weekend. Here's this week's This Week in AI."), then the hook, then "Four minutes to read." Not rendered on the page; the publish run emails it with the link. |
+| `whatsapp` | string | The message James pastes into the WhatsApp broadcast above the link. Two short paragraphs with a blank line between, no link in it: "Hi everyone, here's the latest This Week in AI.", then one or two sentences, under 35 words, on the one story a reader would open it for. No second hook, no weekend greeting, no reading time. Not rendered on the page; the publish run emails it with the link. |
 
 ## Sections
 
