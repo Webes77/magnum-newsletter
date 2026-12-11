@@ -1,0 +1,7 @@
+{
+  "The Newsline": {"url": "https://assets.claude.com/be5ce3d92fc44766801ded7136f8466e3639fbff.jpg", "file": "the-newsline.jpg", "alt": "A man walking past a shopfront talking into his phone, with a coral line drawn through the air beside him", "credit": "Image: Anthropic"},
+  "Looking Sideways": {"url": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Embraer-Enhanced-Takeoff-System.jpg", "file": "looking-sideways.jpg", "alt": "An Embraer E195-E2 jet flying above the clouds at sunset", "credit": "Image: Interesting Engineering"},
+  "The Win": {"url": "https://v3b.fal.media/files/b/0ab60924/ndqMQ27T3DOQddSa5s6GL_JY770pAE.png", "file": "the-win.jpg", "alt": "Cartoon of a joinery owner at her showroom desk, surprised by her laptop, while a tradie in a coral shirt carries a timber door past", "credit": "Illustration: Magnum AI"},
+  "Tool of the Week": {"url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/BrandControl.height-1210.format-webp.webp", "file": "tool-of-the-week.jpg", "alt": "Google's example of a custom style: colour swatches and a pattern turned into matching packaging, a book and a wall", "credit": "Image: Google"},
+  "The Magnum": {"still": "https://v3b.fal.media/files/b/0ab6091d/uMRsTB8w14jjWgnHzEVom_CB3nUgp0.png", "file": "the-magnum.jpg", "original": "magnum-original.png", "model": "google/nano-banana-3 on fal, 3:4, 2K, thinking high"}
+}
