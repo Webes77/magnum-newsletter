@@ -1,6 +1,22 @@
 {
   "issues": [
     {
+      "date": "2026-12-13",
+      "displayDate": "13 December 2026",
+      "title": "The scary AI job that took one minute",
+      "dek": "A client's one-minute step to a monthly AI money review, Claude's new assistant that starts jobs itself, and Gemini learning your brand.",
+      "file": "issues/2026-12-13.html",
+      "contents": [
+        "The Newsline, Claude Duet, the assistant that spots small jobs and starts them before you ask",
+        "Looking Sideways, the passenger jet that takes off by itself once the pilot pushes the levers",
+        "The Win, an owner who kept putting off connecting the accounts to AI, until they did",
+        "Tool of the Week, custom styles in Gemini, so every AI picture comes out in your brand colours",
+        "Prompt of the Week, a monthly money review your AI runs from your accounts, with no made-up numbers",
+        "The Odd One, a student asked AI to find Planet 9, and it turned up something else",
+        "The Magnum, a bakery's whole year as a six-panel comic, from one prompt"
+      ]
+    },
+    {
       "date": "2026-12-06",
       "displayDate": "6 December 2026",
       "title": "He filmed it. AI edited it in 25 minutes.",
