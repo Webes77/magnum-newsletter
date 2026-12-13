@@ -29,3 +29,6 @@ Difference noted: they open on the day's biggest news; our rule opens on The Win
 
 ## Hard edit
 - Round 1 failed The Win (no outcome), panel 3 snow, Odd One overclaims, "A year ago". All fixed. Round 2 failed The Win's structure; reordered, invitation cut. Applied the rest of round 2's fixes except its title, which was ten words.
+
+## 13 Dec, James's change
+James said the client is too easy to identify, because she and others in her group get the newsletter. The Win, opener, title, dek, index and WhatsApp line no longer name the trade, the showroom, the accounting software, the adviser, the gender or any of her quotes; "60 seconds" became "about a minute". The joinery cartoon was replaced with a still life of a desk. Never use this client's details or quotes on the page in future.

@@ -1,13 +1,13 @@
 {
   "date": "2026-12-13",
   "display_date": "13 December 2026",
-  "title": "She feared connecting her books to AI. 60 seconds.",
-  "dek": "A joiner's 60-second step to a monthly AI money review, Claude's new assistant that starts jobs itself, and Gemini learning your brand.",
+  "title": "The scary AI job that took one minute",
+  "dek": "A client's one-minute step to a monthly AI money review, Claude's new assistant that starts jobs itself, and Gemini learning your brand.",
   "hero_alt": "James Wheable at his desk with his bulldog",
   "greeting": "Happy Sunday.",
   "opener": [
-    "One of my clients runs a joinery business, timber doors and windows, and she'd put off connecting her accounts to AI. Her reason was honest: \"It scares me because it's all the financial stuff.\"",
-    "When she finally did it, it took about 60 seconds. Now her AI runs a money review every month."
+    "One of my clients kept putting off connecting their accounts to AI. Handing over the financial side felt like a step too far.",
+    "When it finally happened, it took about a minute. Now the AI runs a money review every month."
   ],
   "index": [
     {
@@ -20,7 +20,7 @@
     },
     {
       "label": "The Win",
-      "line": "a joinery owner who was scared to connect her accounts to AI, until she did"
+      "line": "an owner who kept putting off connecting the accounts to AI, until they did"
     },
     {
       "label": "Tool of the Week",
@@ -90,18 +90,18 @@
     {
       "label": "The Win",
       "client": true,
-      "headline": "Scared to connect her accounts to AI. Now it reviews them monthly.",
+      "headline": "Putting off connecting the accounts to AI. It took one minute.",
       "paragraphs": [
-        "One of my clients owns a joinery business: timber doors and windows, and a showroom. She'd been using AI for small things, like tidying an email reply, and reckoned that was about 5% of what it could do for her.",
-        "The big job was her numbers. A business adviser she works with wanted her reading them every month. That meant pulling reports out of her accounting software, Xero, and pasting them into her AI, about 20 minutes each time.",
-        "The obvious fix was connecting Xero to the AI directly. She'd put it off. \"It scares me because it's all the financial stuff.\"",
-        "When she finally did it, it took about 60 seconds, and all her figures were there for the AI to read. She now runs a financial review on it every month. Her verdict: \"It's going to free up so much freaking time.\""
+        "One of my clients runs a small business. Their AI use was the usual: tidying an email here, a quick answer there.",
+        "The job that mattered was the numbers. Every month meant exporting reports from the accounting software and pasting them into the AI before it could help. A good twenty minutes, every time.",
+        "Connecting the accounts straight to the AI would fix that, but it kept getting put off. Handing financial records to an AI felt like a step too far.",
+        "When it finally happened, it took about a minute, and every figure was there for the AI to read. Now there's a money review every month, and the verdict was blunt: this is going to free up a lot of time."
       ],
       "brief": {
         "do": "Connect your accounting software to your AI, then ask for last month's review. The prompt below asks the right questions and never invents a figure.",
-        "take": "Keeping your numbers away from AI doesn't make them safer. It just means you read them less. Sixty seconds is a cheap cure."
+        "take": "Keeping your numbers away from AI doesn't make them safer. It just means you read them less. One minute is a cheap cure."
       },
-      "illustration_alt": "Cartoon of a joinery owner at her showroom desk, coffee halfway to her mouth, surprised by her laptop, while a tradie in a coral shirt carries a timber door past",
+      "illustration_alt": "Cartoon of an office desk with a laptop and a steaming coffee, a cobwebbed calculator pushed aside and a bin full of printed reports",
       "illustration_credit": "Illustration: Magnum AI"
     },
     {
@@ -178,5 +178,5 @@
     "Pick a quiet half hour and run the money review prompt on last month.",
     "Have a good week."
   ],
-  "whatsapp": "Hi everyone, here's the latest This Week in AI.\n\nOne of my clients was scared to connect her accounts to AI. It took 60 seconds, and now it runs her money review every month."
+  "whatsapp": "Hi everyone, here's the latest This Week in AI.\n\nOne of my clients kept putting off connecting their accounts to AI. It took about a minute, and now it runs a money review every month."
 }
