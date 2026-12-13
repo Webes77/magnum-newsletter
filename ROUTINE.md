@@ -7,14 +7,14 @@ Remy is retired.
 | Routine | Fires (Gold Coast) | Id | Does |
 |---|---|---|---|
 | This Week in AI · Saturday build | Saturday 6am | `trig_01V11Esew2jfd6b4oi8Hzbu2` | Follows **Prompt 1** below. Reads the week's newsletters, finds a real Win in Fireflies and a Looking Sideways, makes the Magnum and every picture in Higgsfield, leaves it all on the branch `claude/draft-YYYY-MM-DD`, and emails James the edition to read if he wants to. |
-| This Week in AI · Sunday publish | Sunday 4pm | `trig_01QT4LvUrH2ZyNEKGRShmRLd` | Follows **Prompt 2** below. Applies any reply from James, fills any gap, publishes, prepares the WhatsApp send for his yes (Step 5C), and emails him. |
+| This Week in AI · Sunday publish | Paused since 13 December 2026; James runs it himself when he is ready | `trig_01QT4LvUrH2ZyNEKGRShmRLd` | Follows **Prompt 2** below. Applies any reply from James, fills any gap, publishes, prepares the WhatsApp send for his yes (Step 5C), and emails him. |
 
 Both routines hold only a short pointer to this file, so a change here takes effect on the next
 run with no routine update. Both have Gmail, Drive, Microsoft 365, Fireflies and Higgsfield attached, and since 19 November 2026 the Sunday publish also has MailerLite, for the subscriber email draft (Step 5B).
 Connectors are attached with RemoteTrigger update (`mcp_connections`). A session that says only
 James can attach them is wrong.
 
-James replies to Saturday's email to change, add a line or stop it. Silence means publish.
+James replies to Saturday's email to change or add a line. Since 13 December 2026 the Sunday publish is paused and James runs it himself, so nothing goes live until he does (James, 13 Dec 2026: "I run it myself manually").
 This replaced his rule that a client Win waits for his yes (James, 7 November 2026: "I don't have
 to do anything each week"), so the Saturday email names the client session behind the Win.
 
@@ -322,7 +322,7 @@ Step 4, pictures. Write build/YYYY-MM-DD/pictures.json as the Pictures rule desc
 
 Step 5, hand over. On a new branch named claude/draft-YYYY-MM-DD, force-add build/YYYY-MM-DD (git add -f, because build/ is ignored) with edition.json, pictures.json, assumptions.md, draft.html and every picture and Magnum file, commit, and push that branch. If the branch already exists, replace it. Do not use Google Drive.
 
-Step 6, email. Using the Microsoft 365 connector's outlook_send_mail (load with ToolSearch "select:mcp__Microsoft_365__outlook_send_mail"), send a plain text email (bodyType 'text') from James's Outlook to james@magnumai.com.au and nobody else. Never send it from the Gmail account. Subject: This Week in AI, D Month YYYY: goes live Sunday 4pm. This is a standing scheduled send with pre-approval for this recipient only. Body, plain text, no markdown symbols, written under the rules headed WRITING TO JAMES below.
+Step 6, email. Using the Microsoft 365 connector's outlook_send_mail (load with ToolSearch "select:mcp__Microsoft_365__outlook_send_mail"), send a plain text email (bodyType 'text') from James's Outlook to james@magnumai.com.au and nobody else. Never send it from the Gmail account. Subject: This Week in AI, D Month YYYY: ready for you to publish. This is a standing scheduled send with pre-approval for this recipient only. Body, plain text, no markdown symbols, written under the rules headed WRITING TO JAMES below.
 
 WRITING TO JAMES
 
@@ -374,8 +374,8 @@ No em dashes anywhere. Never the word "solid". Australian English.
 
 The body is these blocks, in this order, and nothing else. The headings are exactly as written here, each followed by its one line before any content.
 
-NOTHING TO DO: THIS GOES LIVE SUNDAY AT 4PM
-Under it: "Read it if you want to. To change anything, add a line from your week or stop it, reply to this email before 4pm Sunday."
+READ IT, THEN RUN THE SUNDAY PUBLISH WHEN YOU'RE READY
+Under it: "Nothing goes live until you run This Week in AI · Sunday publish in Scheduled. To change anything or add a line from your week, reply to this email before you run it."
 Then one line saying which client session The Win came from, for James's eyes only, so he can tell you to swap it.
 READ THE NEWSLETTER
 Under it: "This is what goes live."
