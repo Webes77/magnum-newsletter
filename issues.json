@@ -1,6 +1,22 @@
 {
   "issues": [
     {
+      "date": "2026-12-20",
+      "displayDate": "20 December 2026",
+      "title": "The honest AI check-up that told a client to do less",
+      "dek": "A client's honest AI check-up on where the money really comes from, a scam warning after the Australia Post leak, and ChatGPT working your computer while you watch.",
+      "file": "issues/2026-12-20.html",
+      "contents": [
+        "The Newsline, five million Australians' details leaked, and the one rule that stops the scam invoices",
+        "Looking Sideways, at Uber, most of the people building apps with AI aren't programmers",
+        "The Win, a client's honest AI check-up, and the online work they dropped because of it",
+        "Tool of the Week, ChatGPT's Skydive, which works your computer while you watch",
+        "Prompt of the Week, an honest check-up on where your money and your hours really go",
+        "The Odd One, AI hacking agents found a game of Tetris and stopped hacking",
+        "The Magnum, your business as a 1987 TV ad, with both prompts"
+      ]
+    },
+    {
       "date": "2026-12-13",
       "displayDate": "13 December 2026",
       "title": "The scary AI job that took one minute",
