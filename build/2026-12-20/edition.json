@@ -1,12 +1,12 @@
 {
   "date": "2026-12-20",
   "display_date": "20 December 2026",
-  "title": "The AI check-up one client refused to read",
-  "dek": "A client's honest AI check-up on where the money really comes from, a scam warning after the Australia Post leak, and talking instead of typing in any app.",
+  "title": "The honest AI check-up that told a client to do less",
+  "dek": "A client's honest AI check-up on where the money really comes from, a scam warning after the Australia Post leak, and ChatGPT working your computer while you watch.",
   "hero_alt": "James Wheable at his desk with his bulldog",
   "greeting": "Happy Sunday.",
   "opener": [
-    "Two people who run a business together asked AI for an honest look at it. One of them refused to read the answer.",
+    "One of my clients asked AI for an honest look at their business. The answer wasn't comfortable.",
     "It said the work they spent the most time on was bringing in almost nothing. So they stopped doing it, and they're happier for it."
   ],
   "index": [
@@ -20,11 +20,11 @@
     },
     {
       "label": "The Win",
-      "line": "a client's blunt AI check-up, and the online work they dropped because of it"
+      "line": "a client's honest AI check-up, and the online work they dropped because of it"
     },
     {
       "label": "Tool of the Week",
-      "line": "Claude's quick write, so you can talk instead of type in any app, free"
+      "line": "ChatGPT's Skydive, which works your computer while you watch"
     },
     {
       "label": "Prompt of the Week",
@@ -94,43 +94,43 @@
       "client": true,
       "headline": "AI said their online work earned almost nothing. They dropped it.",
       "paragraphs": [
-        "One of my clients is two people who run a live performance business together. Their evenings were going on social posts and paid online memberships, on top of the shows and private bookings, and they couldn't tell what any of it was earning.",
+        "One of my clients runs a small events business with a business partner. Their evenings were going on social posts and online content, on top of the events themselves, and they couldn't tell what any of it was earning.",
         "They'd pushed the online side for a long time. It felt like where things were heading.",
-        "So one of them ran the whole business through Claude, with a prompt I'd given them that asks for blunt, honest feedback. It was blunt. Her partner didn't read it, because, in her words, it wasn't nice.",
-        "Here's what the check found. The live shows bring in most of their money, more than four fifths of it. Almost none of their online followers ever pay. The shows were running about a third full, and private bookings were sitting at zero.",
-        "That landed. \"Selling online isn't working,\" she told me. \"We've been spending a lot of time on it for nothing.\"",
-        "So they stopped. They rewrote their plan around two things, filling seats and winning private bookings, and set up their own Claude helpers for exactly that: one for promoting the shows, one for booking enquiries.",
-        "\"We're doing less,\" said the one who wouldn't read it. \"I think that has been good.\" Two weeks after that, with the helpers running, the verdict was simple: \"I'm happy with how it's working.\""
+        "So they ran the whole business through Claude, with a prompt I'd given them that asks for direct, honest feedback. The answer wasn't comfortable.",
+        "The events brought in most of their money. Hardly any of their online followers ever paid a cent. And the events themselves had plenty of empty seats.",
+        "That landed. They stopped the online work and rewrote their plan around one thing: filling the room. Then they set up two Claude helpers, one to promote each event and one to answer enquiries.",
+        "A few weeks on, they're doing less and they're happier with how it's going.",
+        "I've changed a few details so they stay anonymous."
       ],
       "brief": {
         "do": "Ask your AI for an honest check-up on where your money comes from and where your hours go. The prompt below does it without inventing a number.",
-        "take": "Most of us don't need more ideas. We need someone rude enough to say which ones to drop. AI will do it, and it won't want lunch."
+        "take": "Most of us don't need more ideas. We need someone direct enough to say which ones to drop. AI will do it, and it won't want lunch."
       },
-      "illustration_alt": "Cartoon of two performers in sparkly costumes in an empty theatre, one reading a laptop with an eyebrow raised, the other covering her eyes",
+      "illustration_alt": "Cartoon of a business owner in a coral shirt alone at a trestle table in an empty hall after an event, stacked chairs behind him, reading his laptop with one eyebrow raised",
       "illustration_credit": "Illustration: Magnum AI"
     },
     {
       "label": "Tool of the Week",
-      "headline": "Talk instead of type, in any app on your computer",
+      "headline": "Tell ChatGPT what you want and watch it work your computer",
       "lead": [
-        "On 17 December Anthropic added quick write to the Claude desktop app, in beta. Click where you want to write, hold down a shortcut and talk, and Claude types it for you.",
-        "A second shortcut lets you say what you want instead, like \"tell him Thursday's fine, but could we do 2\", and it writes the reply in your email for you."
+        "On 14 December OpenAI launched Skydive in the ChatGPT desktop app. You say or type what you want, and it does it on your computer while you watch: clicking, typing and moving between your apps.",
+        "It started on Mac and has since come to Windows. It can also teach you, circling on screen where to click in software you've never used."
       ],
       "brief": {
-        "why": "The reply you've put off because typing it takes ten minutes now takes one. It works in the app you're already in.",
-        "do": "Install the Claude desktop app, turn on quick write, and answer your next three emails by talking.",
-        "take": "It's taking dictation, minus the person taking it. Free is a very good price for that."
+        "why": "The boring jobs that jump between three apps, like copying details from emails into a spreadsheet, can now be done by talking.",
+        "do": "Already on ChatGPT Pro? Try it on one dull weekly job and watch it closely. Everyone else, keep an eye on it.",
+        "take": "This is where AI is heading: less answering questions, more doing the clicking. Most owners don't need to pay for it yet."
       },
       "paragraphs": [
-        "It's free on every personal plan, Free included, on Mac, Windows and Linux, but not on Team plans yet, and it works in Australia.",
-        "On a paid plan, the Claude phone app can also translate a conversation out loud, handy when a customer at the counter speaks another language."
+        "It's only on ChatGPT Pro, which starts at US$100 a month, and Business Premium. Pro users in Australia have it now.",
+        "It pauses and asks before it sends a message or permanently deletes a file, and pressing Escape twice stops it. OpenAI says it doesn't save video of your screen or recordings of your voice."
       ],
       "link": {
-        "url": "https://claude.com/download",
-        "text": "Claude desktop app: https://claude.com/download"
+        "url": "https://openai.com/index/meet-skydive/",
+        "text": "ChatGPT Skydive: https://openai.com/index/meet-skydive/"
       },
-      "illustration_alt": "Anthropic's example of quick write: a spoken instruction bar reading \"Tell him Thursday's fine, but could we do 2?\" over an open email",
-      "illustration_credit": "Image: Anthropic"
+      "illustration_alt": "OpenAI's Skydive launch card: the Skydive icon, a pointer inside a cloud, between the words OpenAI and Skydive",
+      "illustration_credit": "Image: OpenAI"
     },
     {
       "label": "Prompt of the Week",
