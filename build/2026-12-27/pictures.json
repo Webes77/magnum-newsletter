@@ -1,0 +1,34 @@
+{
+  "The Newsline": {
+    "url": "https://raw.githubusercontent.com/Webes77/magnum-newsletter/claude/draft-2026-12-27/build/2026-12-27/the-newsline.jpg",
+    "file": "the-newsline.jpg",
+    "alt": "OpenAI's launch picture: two hands holding a phone over a mug, with the mug showing live on the phone screen, and the words Live video in ChatGPT Voice",
+    "credit": "Image: OpenAI"
+  },
+  "Looking Sideways": {
+    "url": "https://raw.githubusercontent.com/Webes77/magnum-newsletter/claude/draft-2026-12-27/build/2026-12-27/looking-sideways.jpg",
+    "file": "looking-sideways.jpg",
+    "alt": "Cartoon of a grumpy man on a couch with a big lump on his forehead waving away a worried robot doctor, which gives in and tucks a blanket around him while the dog looks at us, unimpressed",
+    "credit": "Illustration: Magnum AI"
+  },
+  "The Win": {
+    "url": "https://raw.githubusercontent.com/Webes77/magnum-newsletter/claude/draft-2026-12-27/build/2026-12-27/the-win.jpg",
+    "file": "the-win.jpg",
+    "alt": "Cartoon of a woman in a coral cardigan reading aloud into a microphone with one arm flung out like a stage actor, a cat asleep on the pile of pages she's finished",
+    "credit": "Illustration: Magnum AI"
+  },
+  "Tool of the Week": {
+    "url": "https://raw.githubusercontent.com/Webes77/magnum-newsletter/claude/draft-2026-12-27/build/2026-12-27/tool-of-the-week.jpg",
+    "file": "tool-of-the-week.jpg",
+    "alt": "ElevenLabs' voice cloning screens: an instant voice clone being recorded, and a professional voice clone with 30 minutes of recordings added",
+    "credit": "Image: ElevenLabs"
+  },
+  "The Magnum": {
+    "still": "https://raw.githubusercontent.com/Webes77/magnum-newsletter/claude/draft-2026-12-27/build/2026-12-27/the-magnum-still.png",
+    "video": "https://raw.githubusercontent.com/Webes77/magnum-newsletter/claude/draft-2026-12-27/build/2026-12-27/the-magnum.mp4",
+    "file": "the-magnum-still.png",
+    "video_file": "the-magnum.mp4",
+    "alt": "A seagull's-eye view of a beach: its own beak and wings frame a paper parcel of hot chips while a man in a coral bucket hat stares up in horror and a small dog watches",
+    "credit": "Made on fal: openai/gpt-image-2.6/flare/text-to-image, then bytedance/seedance-2.5/us/image-to-video"
+  }
+}
