@@ -1,6 +1,22 @@
 {
   "issues": [
     {
+      "date": "2026-12-27",
+      "displayDate": "27 December 2026",
+      "title": "Two weeks of work, now done in eight minutes",
+      "dek": "A client's training videos took two weeks to make and now take eight minutes, ChatGPT can see through your phone camera, and AI gives in when you argue.",
+      "file": "issues/2026-12-27.html",
+      "contents": [
+        "The Newsline, ChatGPT can now see through your phone camera and talk you through a fix",
+        "Looking Sideways, AI gave safe medical advice, until the patient argued with it",
+        "The Win, a client's training videos took two weeks each to make, now it's eight minutes",
+        "Tool of the Week, ElevenLabs, which learns your voice so you only record once",
+        "Prompt of the Week, turn a job you keep explaining into a short lesson with a quiz",
+        "The Odd One, 17 AI agents were given computer work and held a wedding",
+        "The Magnum, hot chips through the eyes of a seagull, with both prompts"
+      ]
+    },
+    {
       "date": "2026-12-20",
       "displayDate": "20 December 2026",
       "title": "The honest AI check-up that told a client to do less",
