@@ -14,11 +14,11 @@ turns it into the dated page. `tools/example-edition.json` is the 23 August
 | `dek` | string | One sentence for the archive card and the link preview. Under 30 words. |
 | `hero_alt` | string | Alt text for the hero image. |
 | `greeting` | string, optional | Bold first line of the opening card. Default `Happy Sunday.` From 25 Oct 2026. |
-| `opener` | list of strings | From 25 Oct 2026: two or three sentences, under 80 words, in the opening card, opening on the story that pulls hardest and naming two others. The card then lists every headline as numbered contents. |
+| `opener` | list of strings | From 25 Oct 2026: two or three sentences, under 80 words, in the opening card, opening on the same line as the `whatsapp` message (without "Hi everyone"), as a paragraph of its own, then how it happened (James, 28 Dec 2026). The card then lists every headline as numbered contents. |
 | `index` | list of `{label, line}` | One entry per section present, in section order. `line` is under 16 words, lower-case start. |
 | `sections` | list of section objects | In the fixed order below. |
 | `signoff` | list of strings | Two to four short paragraphs. The last one is a plain farewell. |
-| `whatsapp` | string | The message James pastes into the WhatsApp broadcast above the link. Two short paragraphs with a blank line between, no link in it: "Hi everyone, here's the latest This Week in AI.", then one or two sentences, under 35 words, on the one story a reader would open it for. No second hook, no weekend greeting, no reading time. Not rendered on the page; the publish run emails it with the link. |
+| `whatsapp` | string | The message James pastes into the WhatsApp broadcast above the link. Two short paragraphs with a blank line between, no link in it, in the shape James approved on 28 Dec 2026 after he said the old one lacked personality. Paragraph one: "Hi everyone, " and then the strangest true thing in the edition, in the same sentence, under 20 words, because it is all a phone notification shows ("Hi everyone, one of my clients now teaches courses without opening their mouth."). Never open by announcing the newsletter ("here's the latest This Week in AI"). Paragraph two, under 40 words: how it happened in a sentence or two with one number, then one short line from James ("I've heard it. It's them."), only when the source shows he saw, heard or did it. No second story, no weekend greeting, no reading time. Not rendered on the page; the publish run emails it with the link. |
 
 ## Sections
 
