@@ -1,0 +1,34 @@
+{
+  "The Newsline": {
+    "url": "https://raw.githubusercontent.com/Webes77/magnum-newsletter/claude/draft-2027-01-03/build/2027-01-03/newsline.png",
+    "file": "newsline.png",
+    "alt": "Cartoon of a small robot caught behind a woman's desk, running a tape measure along her computer, while she looks on with folded arms and a dog stares at it",
+    "credit": "Illustration: Magnum AI"
+  },
+  "Looking Sideways": {
+    "url": "https://raw.githubusercontent.com/Webes77/magnum-newsletter/claude/draft-2027-01-03/build/2027-01-03/looking-sideways.jpg",
+    "file": "looking-sideways.jpg",
+    "alt": "An AI-made picture of a pink and gold Nutcracker music box cake with opening doors, lights and a ballerina in the middle",
+    "credit": "Image: The Guardian. Made by AI, sent to a real bakery."
+  },
+  "The Win": {
+    "url": "https://raw.githubusercontent.com/Webes77/magnum-newsletter/claude/draft-2027-01-03/build/2027-01-03/win.png",
+    "file": "win.png",
+    "alt": "Cartoon of a furniture seller with his boots on the desk as a quote slides out of the printer, while a colleague in the doorway checks the clock in disbelief",
+    "credit": "Illustration: Magnum AI"
+  },
+  "Tool of the Week": {
+    "url": "https://raw.githubusercontent.com/Webes77/magnum-newsletter/claude/draft-2027-01-03/build/2027-01-03/tool.png",
+    "file": "tool.png",
+    "alt": "Goblin Tools' Magic ToDo page with the job Reopen the shop after the Christmas break split into seven smaller steps",
+    "credit": "Image: Goblin Tools"
+  },
+  "The Magnum": {
+    "still": "https://raw.githubusercontent.com/Webes77/magnum-newsletter/claude/draft-2027-01-03/build/2027-01-03/the-magnum-2027-01-03-poster.png",
+    "still_file": "the-magnum-2027-01-03-poster.png",
+    "video": "https://raw.githubusercontent.com/Webes77/magnum-newsletter/claude/draft-2027-01-03/build/2027-01-03/the-magnum-2027-01-03.mp4",
+    "video_file": "the-magnum-2027-01-03.mp4",
+    "alt": "A split view of a backyard pool: above the water a man dozes on an inflatable flamingo, and below it a humpback whale rises out of a deep blue ocean",
+    "credit": "Made by Magnum AI on fal"
+  }
+}
